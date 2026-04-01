@@ -1,0 +1,1 @@
+Le CSS a été réalisée en partie via ChatGPT, ainsi que l'ajout des icônes (lieu, telephone, etc ...) et des barres de progression.
